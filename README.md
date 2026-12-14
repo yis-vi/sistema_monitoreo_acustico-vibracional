@@ -45,8 +45,7 @@ sistema_monitoreo_acustico-vibracional/
     └── programacion/
         ├── codigo-cabina.ino
         └── codigo-sentina.ino
-
-
+```
 ---
 
 ## Equipo de Desarrollo
