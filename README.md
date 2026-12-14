@@ -3,7 +3,7 @@
 # Sistema Embarcado de Monitoreo Acústico-Vibracional
 ### Alerta preventiva en tiempo real para detección temprana de fallas
 
-`Ingeniería Electrónica` • `Sistemas Embarcados` • `KiCad EDA` • `Prototipo 1`
+`Ingeniería Electrónica` • `Sistemas Embarcados` • `KiCad EDA` • `Prototipo final`
 
 </div>
 
@@ -21,27 +21,31 @@
 * **Alerta preventiva:** Notificación inmediata ante desviaciones críticas para evitar daños mayores en el equipo.
 
 ---
-
 ## Estructura del Repositorio
 
-Todos los entregables, esquemáticos y documentos técnicos están centralizados en una única carpeta para mantener el repositorio ordenado:
+Los entregables, esquemáticos, modelos 3D y documentación técnica están organizados en tres carpetas principales según la etapa del proyecto:
 
 ```text
 sistema_monitoreo_acustico-vibracional/
-|__ modelo 3d/
-|  |__modelo sentina
-|__|__modelo cabina 
-├── prototipo/
+├── README.md
+├── 01_requerimientos-y-arquitectura/
 │   ├── Definicion de requerimientos y modelo canvas.pdf
-│   ├── IMG-20261110-WA0028.jpg
-│   ├── sistema_monitoreo_acustico-vibracional.kicad_pro
-│   ├── sistema_monitoreo_acustico-vibracional.kicad_sch
-│   ├── sistema_monitoreo_acustico-vibracional.kicad_pcb
-│   └── sym-lib-table
-└── README.md
-```
+│   └── diagrama-caja-negra.jpg
+├── 02_documentacion-desarrollo/
+│   └── README.md
+└── 03_prototipo-final/
+    ├── kicad/
+    │   ├── esquema-cabina.pdf
+    │   ├── esquema-sentina.pdf
+    │   ├── pcb_sentina.zip
+    │   └── sistema-cabina.zip
+    ├── modelo-3d/
+    │   ├── modelo-cabina/
+    │   └── modelo-sentina/
+    └── programacion/
+        ├── codigo-cabina.ino
+        └── codigo-sentina.ino
 
-**[Explorar todos los archivos en la carpeta `proyecto/`](./proyecto)**
 
 ---
 
