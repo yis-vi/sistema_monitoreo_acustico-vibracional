@@ -45,16 +45,6 @@ sistema_monitoreo_acustico-vibracional/
 
 ---
 
-## Estado del Desarrollo
-
-- [x] Definición de requerimientos y Business Model Canvas
-- [x] Diseño de diagrama de bloques y arquitectura del sistema
-- [x] Diseño de esquemático electrónico en KiCad (Prototipo 1)
-- [ ] Enrutamiento final de placa PCB y validación
-- [ ] Pruebas de adquisición acústico-vibracional en tiempo real
-
----
-
 ## Equipo de Desarrollo
 
 | Integrante | Programa Académico |
@@ -64,18 +54,3 @@ sistema_monitoreo_acustico-vibracional/
 | **Juan David Martínez Padilla** | Ingeniería Electrónica |
 | **Yised Viviana Bellaizan Valencia** | Ingeniería Electrónica |
 
----
-
-## Contexto Académico
-
-| Detalle | Información |
-| :--- | :--- |
-| **Asignaturas** | Taller de Ingeniería Electrónica / Introducción a la Ingeniería Electrónica |
-| **Herramientas** | KiCad EDA / Sistemas Embebidos |
-| **Versión actual** | Prototipo 1 |
-
----
-
-<div align="center">
-  <sub>Proyecto de Ingeniería Electrónica — Prototipo de Monitoreo de Vibración y Acústica</sub>
-</div>
